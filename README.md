@@ -48,35 +48,33 @@ This helps maintain user interest and makes the game more fun and interactive �
 
 ---
 
-## 🔊 Sound & Animation
+# 🎵 Sound & Animation
 
-🎵 Sound triggers on **Game Over**  
-🎨 Buttons **scale & animate** on selection and highlights  
-✨ Highlight animation improves game feel, interaction, and responsiveness  
+- 🎶 Sound triggers on Game Over
+- 🪩 Buttons animate on selection and highlight
+- ✨ Highlight effect improves interactivity
 
 ---
 
-## 📷 Preview Screenshot
+## 🖼 Preview Screenshot
 
-```markdown
 ![Game Preview](preview.png)
 
 ---
 
-## 🏆 Future Improvements
-
-🔧 Track & Save Highest Score
-🎯 Add difficulty levels (speed + more colors)
-📱 Mobile vibration on wrong click
-🎵 Background music toggle & volume control
-🌈 Theme switch (dark/light mode)
-🏅 Leaderboard (LocalStorage / Backend support)
-⚙️ Add settings menu for sound, animations & themes
+## 🚀 Future Improvements
+- Track & Save Highest Score
+- Add Difficulty Levels (speed + more colors)
+- Mobile vibration on wrong click
+- Background music + volume control
+- Theme switch (dark/light mode)
+- Leaderboard (LocalStorage)
+- Settings menu (sound, animations, colors)
 
 ---
 
 ## 👨‍💻 Author
+**Developed by:** Pankaj Garg  
+A beginner-friendly JavaScript project focusing on logic building and UI experience.
 
-👋 Developed by: Pankaj Garg
-💡 A beginner-friendly interactive JavaScript project focusing on logic building and better UI experience.
-⭐ If you find this project interesting, consider starring the repository!
+⭐ If you like this project, consider **starring the repository**!
