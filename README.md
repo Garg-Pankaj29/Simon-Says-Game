@@ -4,6 +4,11 @@ A fun and interactive **Simon Says memory game** built using **HTML, CSS, and Ja
 
 ---
 
+## 🚀 Live Demo
+https://garg-pankaj29.github.io/Simon-Says-Game/
+
+---
+
 ## 🚀 Features
 
 ✔️ Random sequence generator for 4 colors  
